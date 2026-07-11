@@ -63,7 +63,7 @@ I am passionate about **Digital Design, RTL Design, and ASIC Verification**. I e
 - Encoders & Decoders
 - Binary ↔ Gray Code Converter
 - Sequence Detector
-- FIFO
+- FIFO Design
 - Counters
 - Shift Registers
 
@@ -78,6 +78,7 @@ More projects are coming soon...
 - AXI Verification
 - APB Verification
 - Assertion-Based Verification
+- 
 
 ---
 
@@ -85,5 +86,10 @@ More projects are coming soon...
 
 - LinkedIn: https://www.linkedin.com/in/kurubakavitha
 - GitHub: https://github.com/Kavitha-Kuruba
+- 📧 Email:kurubakavitha24220@gmail.com
 
 ⭐ Thank you for visiting my profile!
+
+I'm always open to learning, collaborating, and connecting with professionals in the VLSI and Semiconductor industry.
+
+Let's build reliable silicon together! 🚀

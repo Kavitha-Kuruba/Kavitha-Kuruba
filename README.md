@@ -41,10 +41,10 @@ I am passionate about **Digital Design, RTL Design, and ASIC Verification**. I e
 - AXI
 - I2C
 
-### Tools
+### Tools 
 - QuestaSim
 - Vivado
-- EDA Playground
+- Synopsys VCS (via EDA Playground)
 - Git & GitHub
 
 ---

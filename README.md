@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="vlsi-banner.png" width="100%">
+  <img src="github-vlsi-banner.png" width="100%">
 </p>
 # Hi 👋, I'm Kuruba Kavitha
 

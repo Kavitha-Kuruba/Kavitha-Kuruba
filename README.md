@@ -1,16 +1,86 @@
-## Hi there 👋
+# Hi 👋, I'm Kuruba Kavitha
 
-<!--
-**Kavitha-Kuruba/Kavitha-Kuruba** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🌟 Aspiring VLSI Design Verification Engineer
 
-Here are some ideas to get you started:
+I am passionate about **Digital Design, RTL Design, and ASIC Verification**. I enjoy designing digital circuits, developing Verilog/SystemVerilog projects, and continuously improving my verification skills. I am currently seeking opportunities to contribute as a **Design Verification Engineer** while expanding my knowledge of modern verification methodologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 👩‍💻 About Me
+
+- 🎓 Electronics and Communication Engineering Graduate
+- 💻 Interested in ASIC Design Verification
+- 📚 Currently learning **SystemVerilog, UVM, AXI, APB, and Assertions**
+- 🔍 Strong foundation in Digital Electronics and RTL Design
+- 🚀 Actively building Verilog and SystemVerilog projects on GitHub
+- 🎯 Career Goal: Become a skilled ASIC Design Verification Engineer
+
+---
+
+## 🛠️ Technical Skills
+
+### Hardware Description Languages
+- Verilog HDL
+- SystemVerilog
+
+### Digital Design
+- Combinational Logic
+- Sequential Logic
+- FSM Design
+- RTL Design
+- Timing Concepts
+
+### Verification
+- Testbench Development
+- Assertions (Learning)
+- Functional Verification
+- UVM (Learning)
+
+### Protocols
+- APB
+- AXI
+- I2C
+
+### Tools
+- QuestaSim
+- Vivado
+- EDA Playground
+- Git & GitHub
+
+---
+
+## 📂 Featured Projects
+
+- Half Adder
+- Full Adder
+- Ripple Carry Adder
+- Carry Lookahead Adder
+- Multiplexers
+- Demultiplexers
+- Encoders & Decoders
+- Binary ↔ Gray Code Converter
+- Sequence Detector
+- FIFO
+- Counters
+- Shift Registers
+
+More projects are coming soon...
+
+---
+
+## 🌱 Currently Learning
+
+- Advanced SystemVerilog
+- UVM Methodology
+- AXI Verification
+- APB Verification
+- Assertion-Based Verification
+
+---
+
+## 📫 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/kurubakavitha
+- GitHub: https://github.com/Kavitha-Kuruba
+
+⭐ Thank you for visiting my profile!
